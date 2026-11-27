@@ -3,8 +3,8 @@
 Bu depo, **Veri Madenciliği (FET445)** dersi kapsamında hazırlanan **"Olay Anı Suç ve Mekan Özelliklerinden Tutuklama Kararı Öngörülebilir mi?"** başlıklı sınıflandırma projesinin dokümanlarını, analiz notebook'larını ve kodlarını içermektedir.
 
 ## Ekip Üyeleri
-* **Özgenur Güre — 23040101015
-* **Irmak Arkıoğullarından — 23040101064
+* **Özgenur Güre** — 23040101015
+* **Irmak Arkıoğullarından** — 23040101064
 
 ## Proje Özeti
 * **Rota / Görev Türü:** Sınıflandırma (Binary Classification)
