@@ -1,0 +1,11 @@
+Model,Öznitelik Seçimi,Öznitelik Sayısı,CV PR-AUC,CV ROC-AUC,CV F1,Test PR-AUC,Test ROC-AUC,Test F1,Train-CV Gap,CV Süresi (s),Fit Süresi (s)
+DummyClassifier,Tam,984*,0.1220 ± 0.0000,0.5000 ± 0.0000,0.0000 ± 0.0000,,,,,,
+Logistic Regression,Tam,984*,0.7083 ± 0.0060,0.8938 ± 0.0019,0.4974 ± 0.0040,,,,,,
+k-NN (25k),Tam,Fold bazlı,0.6020 ± 0.0096,0.8344 ± 0.0029,0.5761 ± 0.0171,,,,,,
+XGBoost Base,Tam,984*,0.7125 ± 0.0061,0.8943 ± 0.0019,0.4990 ± 0.0039,,,,,,
+HistGradientBoosting,Tam,984*,0.7156 ± 0.0060,,,0.7175,,0.4987,,1637.7,336.9
+XGBoost Tuned,Tam,984,0.7182 ± 0.0058,,,0.7212,0.8975,0.5033,0.0254,112.3,15.7
+XGBoost,MI - SelectKBest,25,0.5851 ± 0.0049,,0.4177 ± 0.0036,0.5853,,0.4187,0.0133,350.8,
+XGBoost,MI - SelectKBest,50,0.6280 ± 0.0034,,0.4396 ± 0.0034,0.6287,,0.4431,0.0297,357.7,
+XGBoost,MI - SelectKBest,100,0.6614 ± 0.0044,,0.4656 ± 0.0031,0.6726,,0.4641,0.0447,362.6,
+Logistic Regression,L1 - SelectFromModel,452,0.7070 ± 0.0061,0.8935 ± 0.0020,0.4958 ± 0.0044,,,,0.003,328.3,108.2

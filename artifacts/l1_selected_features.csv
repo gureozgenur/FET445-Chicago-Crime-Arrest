@@ -1,0 +1,453 @@
+Seçilen Öznitelikler
+num__Domestic
+num__Beat
+num__District
+num__Ward
+num__Community Area
+num__Year
+num__crime_hour
+num__crime_dayofweek
+num__crime_month
+cat__IUCR_0281
+cat__IUCR_031A
+cat__IUCR_031B
+cat__IUCR_0320
+cat__IUCR_0325
+cat__IUCR_033A
+cat__IUCR_041A
+cat__IUCR_0430
+cat__IUCR_0440
+cat__IUCR_0454
+cat__IUCR_0461
+cat__IUCR_0462
+cat__IUCR_0470
+cat__IUCR_0486
+cat__IUCR_0496
+cat__IUCR_0497
+cat__IUCR_0498
+cat__IUCR_0554
+cat__IUCR_0560
+cat__IUCR_0580
+cat__IUCR_0610
+cat__IUCR_0650
+cat__IUCR_0860
+cat__IUCR_0870
+cat__IUCR_0890
+cat__IUCR_0915
+cat__IUCR_0917
+cat__IUCR_0920
+cat__IUCR_0930
+cat__IUCR_1020
+cat__IUCR_1025
+cat__IUCR_1090
+cat__IUCR_1120
+cat__IUCR_1121
+cat__IUCR_1122
+cat__IUCR_1130
+cat__IUCR_1150
+cat__IUCR_1152
+cat__IUCR_1153
+cat__IUCR_1154
+cat__IUCR_1156
+cat__IUCR_1170
+cat__IUCR_1200
+cat__IUCR_1206
+cat__IUCR_1210
+cat__IUCR_1220
+cat__IUCR_1242
+cat__IUCR_1261
+cat__IUCR_1310
+cat__IUCR_1320
+cat__IUCR_1340
+cat__IUCR_1365
+cat__IUCR_141A
+cat__IUCR_141B
+cat__IUCR_143A
+cat__IUCR_1477
+cat__IUCR_1506
+cat__IUCR_1540
+cat__IUCR_1562
+cat__IUCR_1570
+cat__IUCR_1581
+cat__IUCR_1582
+cat__IUCR_1585
+cat__IUCR_1710
+cat__IUCR_1750
+cat__IUCR_1753
+cat__IUCR_1780
+cat__IUCR_1790
+cat__IUCR_2093
+cat__IUCR_2820
+cat__IUCR_2825
+cat__IUCR_2826
+cat__IUCR_2850
+cat__IUCR_2851
+cat__IUCR_2870
+cat__IUCR_2890
+cat__IUCR_3710
+cat__IUCR_3731
+cat__IUCR_3970
+cat__IUCR_4386
+cat__IUCR_4387
+cat__IUCR_4389
+cat__IUCR_4650
+cat__IUCR_4651
+cat__IUCR_5000
+cat__IUCR_5001
+cat__IUCR_5002
+cat__IUCR_5007
+cat__IUCR_5011
+cat__IUCR_501A
+cat__IUCR_502P
+cat__IUCR_502R
+cat__IUCR_5110
+cat__IUCR_5111
+cat__IUCR_infrequent_sklearn
+cat__Primary Type_ASSAULT
+cat__Primary Type_BATTERY
+cat__Primary Type_BURGLARY
+cat__Primary Type_CONCEALED CARRY LICENSE VIOLATION
+cat__Primary Type_CRIMINAL DAMAGE
+cat__Primary Type_CRIMINAL SEXUAL ASSAULT
+cat__Primary Type_CRIMINAL TRESPASS
+cat__Primary Type_HOMICIDE
+cat__Primary Type_INTERFERENCE WITH PUBLIC OFFICER
+cat__Primary Type_INTIMIDATION
+cat__Primary Type_KIDNAPPING
+cat__Primary Type_LIQUOR LAW VIOLATION
+cat__Primary Type_MOTOR VEHICLE THEFT
+cat__Primary Type_NARCOTICS
+cat__Primary Type_OBSCENITY
+cat__Primary Type_PROSTITUTION
+cat__Primary Type_ROBBERY
+cat__Primary Type_STALKING
+cat__Primary Type_THEFT
+"cat__Description_AGG. DOMESTIC BATTERY - HANDS, FISTS, FEET, SERIOUS INJURY"
+cat__Description_AGGRAVATED
+cat__Description_AGGRAVATED - HANDGUN
+cat__Description_AGGRAVATED - KNIFE / CUTTING INSTRUMENT
+cat__Description_AGGRAVATED - OTHER DANGEROUS WEAPON
+cat__Description_AGGRAVATED - OTHER FIREARM
+cat__Description_AGGRAVATED CRIMINAL SEXUAL ABUSE
+cat__Description_AGGRAVATED DOMESTIC BATTERY - OTHER DANGEROUS WEAPON
+"cat__Description_AGGRAVATED P.O. - HANDS, FISTS, FEET, NO / MINOR INJURY"
+"cat__Description_AGGRAVATED P.O. - HANDS, FISTS, FEET, SERIOUS INJURY"
+cat__Description_AGGRAVATED POLICE OFFICER - HANDGUN
+"cat__Description_AGGRAVATED POLICE OFFICER - HANDS, FISTS, FEET, NO INJURY"
+cat__Description_AGGRAVATED POLICE OFFICER - OTHER DANGEROUS WEAPON
+cat__Description_AGGRAVATED SEXUAL ASSAULT OF CHILD BY FAMILY MEMBER
+cat__Description_AGGRAVATED VEHICULAR HIJACKING
+cat__Description_ANIMAL ABUSE / NEGLECT
+cat__Description_ARMED - HANDGUN
+cat__Description_ARMED - OTHER FIREARM
+cat__Description_ARSON THREAT
+cat__Description_ATTEMPT - AUTOMOBILE
+cat__Description_ATTEMPT - FINANCIAL IDENTITY THEFT
+cat__Description_ATTEMPT AGGRAVATED
+cat__Description_ATTEMPT ARMED - HANDGUN
+cat__Description_ATTEMPT ARSON
+cat__Description_ATTEMPT FORCIBLE ENTRY
+cat__Description_ATTEMPT THEFT
+cat__Description_BOMB THREAT
+cat__Description_BY FIRE
+cat__Description_CHILD ABDUCTION
+cat__Description_CHILD ABUSE
+cat__Description_CHILD PORNOGRAPHY
+cat__Description_COMPUTER FRAUD
+cat__Description_COUNTERFEIT CHECK
+cat__Description_CREDIT CARD FRAUD
+"cat__Description_CYCLE, SCOOTER, BIKE WITH VIN"
+cat__Description_DOMESTIC BATTERY SIMPLE
+cat__Description_ENDANGERING LIFE / HEALTH OF CHILD
+cat__Description_EXTORTION
+cat__Description_FALSE / STOLEN / ALTERED TRP
+cat__Description_FINANCIAL IDENTITY THEFT $300 AND UNDER
+cat__Description_FINANCIAL IDENTITY THEFT OVER $ 300
+cat__Description_FORGERY
+cat__Description_FOUND SUSPECT NARCOTICS
+cat__Description_FROM BUILDING
+cat__Description_GUN OFFENDER - ANNUAL REGISTRATION
+cat__Description_GUN OFFENDER - DUTY TO REGISTER
+cat__Description_HARASSMENT BY ELECTRONIC MEANS
+cat__Description_HARASSMENT BY TELEPHONE
+cat__Description_HOME INVASION
+cat__Description_ILLEGAL USE CASH CARD
+cat__Description_IMPERSONATION
+cat__Description_LICENSE VIOLATION
+cat__Description_NON-AGGRAVATED
+cat__Description_NON-CONSENSUAL DISSEMINATION OF PRIVATE SEXUAL IMAGES
+cat__Description_OBSTRUCTING IDENTIFICATION
+cat__Description_OTHER CRIME AGAINST PERSON
+cat__Description_OTHER CRIME INVOLVING PROPERTY
+cat__Description_OTHER OFFENSE
+cat__Description_OTHER VEHICLE OFFENSE
+cat__Description_OTHER VIOLATION
+cat__Description_OVER $500
+cat__Description_PEEPING TOM
+cat__Description_POCKET-PICKING
+cat__Description_PREDATORY
+"cat__Description_PROTECTED EMPLOYEE - HANDS, FISTS, FEET, NO / MINOR INJURY"
+cat__Description_PUBLIC INDECENCY
+cat__Description_RECKLESS CONDUCT
+cat__Description_RECKLESS FIREARM DISCHARGE
+cat__Description_RESIST / OBSTRUCT / DISARM OFFICER
+cat__Description_RETAIL THEFT
+cat__Description_SEX OFFENDER - FAIL TO REGISTER
+cat__Description_SEX OFFENDER - FAIL TO REGISTER NEW ADDRESS
+cat__Description_SEXUAL ASSAULT OF CHILD BY FAMILY MEMBER
+cat__Description_SIMPLE
+cat__Description_SOLICIT ON PUBLIC WAY
+cat__Description_STOLEN PROPERTY BUY / RECEIVE / POSSESS
+cat__Description_STRONG ARM - NO WEAPON
+cat__Description_TELEPHONE THREAT
+cat__Description_THEFT / RECOVERY - AUTOMOBILE
+"cat__Description_THEFT BY LESSEE, MOTOR VEHICLE"
+cat__Description_THEFT OF LABOR / SERVICES
+cat__Description_THEFT OF LOST / MISLAID PROPERTY
+cat__Description_TO CITY OF CHICAGO PROPERTY
+cat__Description_TO PROPERTY
+cat__Description_TO RESIDENCE
+cat__Description_TO STATE SUP LAND
+cat__Description_TO STATE SUPPORTED PROPERTY
+cat__Description_TO VEHICLE
+"cat__Description_TRUCK, BUS, MOTOR HOME"
+cat__Description_UNAUTHORIZED VIDEOTAPING
+cat__Description_UNLAWFUL POSSESSION - HANDGUN
+cat__Description_UNLAWFUL USE - HANDGUN
+cat__Description_UNLAWFUL USE - OTHER FIREARM
+cat__Description_VEHICLE TITLE / REGISTRATION OFFENSE
+cat__Description_VEHICULAR HIJACKING
+cat__Description_VIOLATE ORDER OF PROTECTION
+cat__Description_VIOLATION GPS MONITORING DEVICE
+cat__Description_VIOLATION OF CIVIL NO CONTACT ORDER
+cat__Description_infrequent_sklearn
+cat__Location Description_AIRCRAFT
+cat__Location Description_AIRPORT EXTERIOR - NON-SECURE AREA
+cat__Location Description_AIRPORT TERMINAL LOWER LEVEL - NON-SECURE AREA
+cat__Location Description_AIRPORT TERMINAL UPPER LEVEL - NON-SECURE AREA
+cat__Location Description_AIRPORT TERMINAL UPPER LEVEL - SECURE AREA
+cat__Location Description_ALLEY
+cat__Location Description_APARTMENT
+cat__Location Description_APPLIANCE STORE
+cat__Location Description_BANK
+cat__Location Description_BAR OR TAVERN
+cat__Location Description_CHA APARTMENT
+cat__Location Description_COMMERCIAL / BUSINESS OFFICE
+cat__Location Description_CONSTRUCTION SITE
+cat__Location Description_CONVENIENCE STORE
+cat__Location Description_CTA BUS
+cat__Location Description_CTA BUS STOP
+cat__Location Description_CTA PLATFORM
+cat__Location Description_CTA STATION
+cat__Location Description_CTA TRAIN
+cat__Location Description_CURRENCY EXCHANGE
+cat__Location Description_DAY CARE CENTER
+cat__Location Description_DEPARTMENT STORE
+cat__Location Description_DRIVEWAY - RESIDENTIAL
+cat__Location Description_DRUG STORE
+cat__Location Description_GAS STATION
+cat__Location Description_GOVERNMENT BUILDING / PROPERTY
+cat__Location Description_GROCERY FOOD STORE
+cat__Location Description_HOTEL / MOTEL
+cat__Location Description_HOUSE
+cat__Location Description_JAIL / LOCK-UP FACILITY
+cat__Location Description_MEDICAL / DENTAL OFFICE
+cat__Location Description_MOVIE HOUSE / THEATER
+cat__Location Description_NURSING / RETIREMENT HOME
+cat__Location Description_OTHER (SPECIFY)
+cat__Location Description_OTHER RAILROAD PROPERTY / TRAIN DEPOT
+cat__Location Description_PARKING LOT / GARAGE (NON RESIDENTIAL)
+cat__Location Description_POLICE FACILITY / VEHICLE PARKING LOT
+cat__Location Description_RESIDENCE
+cat__Location Description_RESIDENCE - GARAGE
+cat__Location Description_RESIDENCE - PORCH / HALLWAY
+cat__Location Description_RESTAURANT
+cat__Location Description_SCHOOL - PRIVATE GROUNDS
+cat__Location Description_SCHOOL - PUBLIC BUILDING
+cat__Location Description_SCHOOL - PUBLIC GROUNDS
+cat__Location Description_SIDEWALK
+cat__Location Description_SMALL RETAIL STORE
+cat__Location Description_SPORTS ARENA / STADIUM
+cat__Location Description_STREET
+cat__Location Description_VACANT LOT / LAND
+cat__Location Description_VEHICLE NON-COMMERCIAL
+cat__Location Description_WAREHOUSE
+cat__Location Description_infrequent_sklearn
+cat__FBI Code_02
+cat__FBI Code_03
+cat__FBI Code_04B
+cat__FBI Code_05
+cat__FBI Code_06
+cat__FBI Code_07
+cat__FBI Code_08A
+cat__FBI Code_08B
+cat__FBI Code_10
+cat__FBI Code_11
+cat__FBI Code_14
+cat__FBI Code_15
+cat__FBI Code_16
+cat__FBI Code_17
+cat__FBI Code_18
+cat__FBI Code_20
+cat__FBI Code_22
+cat__FBI Code_24
+cat__FBI Code_26
+cat__FBI Code_infrequent_sklearn
+"cat__Latitude_41,651431329"
+"cat__Latitude_41,680418426"
+"cat__Latitude_41,692569761"
+"cat__Latitude_41,695982095"
+"cat__Latitude_41,722578383"
+"cat__Latitude_41,729170867"
+"cat__Latitude_41,736148121"
+"cat__Latitude_41,736259984"
+"cat__Latitude_41,742710224"
+"cat__Latitude_41,750940757"
+"cat__Latitude_41,751928332"
+"cat__Latitude_41,754592961"
+"cat__Latitude_41,76015578"
+"cat__Latitude_41,766102387"
+"cat__Latitude_41,788987036"
+"cat__Latitude_41,803181616"
+"cat__Latitude_41,803365964"
+"cat__Latitude_41,851393305"
+"cat__Latitude_41,853930752"
+"cat__Latitude_41,864493678"
+"cat__Latitude_41,865397377"
+"cat__Latitude_41,866331725"
+"cat__Latitude_41,866341527"
+"cat__Latitude_41,866988841"
+"cat__Latitude_41,867414944"
+"cat__Latitude_41,867428687"
+"cat__Latitude_41,868165405"
+"cat__Latitude_41,868180939"
+"cat__Latitude_41,869786389"
+"cat__Latitude_41,873699424"
+"cat__Latitude_41,874363279"
+"cat__Latitude_41,877822179"
+"cat__Latitude_41,881088655"
+"cat__Latitude_41,881183104"
+"cat__Latitude_41,882470918"
+"cat__Latitude_41,883475491"
+"cat__Latitude_41,883500187"
+"cat__Latitude_41,884493832"
+"cat__Latitude_41,884650262"
+"cat__Latitude_41,885557376"
+"cat__Latitude_41,889906681"
+"cat__Latitude_41,890384236"
+"cat__Latitude_41,891062111"
+"cat__Latitude_41,891694878"
+"cat__Latitude_41,891990384"
+"cat__Latitude_41,892753031"
+"cat__Latitude_41,893469034"
+"cat__Latitude_41,894465726"
+"cat__Latitude_41,895140898"
+"cat__Latitude_41,896010965"
+"cat__Latitude_41,896565217"
+"cat__Latitude_41,896714548"
+"cat__Latitude_41,899410159"
+"cat__Latitude_41,903304304"
+"cat__Latitude_41,903478069"
+"cat__Latitude_41,903892302"
+"cat__Latitude_41,903996883"
+"cat__Latitude_41,909664252"
+"cat__Latitude_41,910533752"
+"cat__Latitude_41,910764867"
+"cat__Latitude_41,92510186"
+"cat__Latitude_41,925843451"
+"cat__Latitude_41,930906002"
+"cat__Latitude_41,931582515"
+"cat__Latitude_41,93743245"
+"cat__Latitude_41,94044868"
+"cat__Latitude_41,945238279"
+"cat__Latitude_41,960211239"
+"cat__Latitude_41,976290414"
+"cat__Latitude_41,9764212"
+"cat__Latitude_41,976762981"
+"cat__Latitude_41,977017622"
+"cat__Latitude_41,998734156"
+"cat__Latitude_42,000543176"
+"cat__Latitude_42,019399237"
+cat__Latitude_infrequent_sklearn
+"cat__Longitude_-87,527258234"
+"cat__Longitude_-87,551235346"
+"cat__Longitude_-87,556752911"
+"cat__Longitude_-87,573539169"
+"cat__Longitude_-87,585432024"
+"cat__Longitude_-87,596653142"
+"cat__Longitude_-87,611461502"
+"cat__Longitude_-87,617043461"
+"cat__Longitude_-87,622682706"
+"cat__Longitude_-87,623841071"
+"cat__Longitude_-87,624100509"
+"cat__Longitude_-87,624109917"
+"cat__Longitude_-87,624131266"
+"cat__Longitude_-87,624193896"
+"cat__Longitude_-87,624241063"
+"cat__Longitude_-87,624255632"
+"cat__Longitude_-87,624485177"
+"cat__Longitude_-87,625185222"
+"cat__Longitude_-87,625340136"
+"cat__Longitude_-87,625817031"
+"cat__Longitude_-87,626155832"
+"cat__Longitude_-87,626342565"
+"cat__Longitude_-87,627021129"
+"cat__Longitude_-87,627231186"
+"cat__Longitude_-87,62743954"
+"cat__Longitude_-87,627683859"
+"cat__Longitude_-87,627847625"
+"cat__Longitude_-87,627876698"
+"cat__Longitude_-87,627876969"
+"cat__Longitude_-87,627915459"
+"cat__Longitude_-87,628068782"
+"cat__Longitude_-87,629070243"
+"cat__Longitude_-87,6304532"
+"cat__Longitude_-87,631433102"
+"cat__Longitude_-87,631460067"
+"cat__Longitude_-87,631858359"
+"cat__Longitude_-87,632648229"
+"cat__Longitude_-87,634088181"
+"cat__Longitude_-87,639158"
+"cat__Longitude_-87,640660777"
+"cat__Longitude_-87,643013039"
+"cat__Longitude_-87,643230238"
+"cat__Longitude_-87,644017035"
+"cat__Longitude_-87,649180491"
+"cat__Longitude_-87,650710119"
+"cat__Longitude_-87,651081589"
+"cat__Longitude_-87,65364901"
+"cat__Longitude_-87,653832316"
+"cat__Longitude_-87,655181405"
+"cat__Longitude_-87,656591889"
+"cat__Longitude_-87,657205006"
+"cat__Longitude_-87,658120918"
+"cat__Longitude_-87,660613118"
+"cat__Longitude_-87,660715471"
+"cat__Longitude_-87,662437948"
+"cat__Longitude_-87,662706548"
+"cat__Longitude_-87,666379171"
+"cat__Longitude_-87,670064675"
+"cat__Longitude_-87,671992307"
+"cat__Longitude_-87,675049485"
+"cat__Longitude_-87,68498211"
+"cat__Longitude_-87,692447486"
+"cat__Longitude_-87,702341464"
+"cat__Longitude_-87,704705156"
+"cat__Longitude_-87,709271389"
+"cat__Longitude_-87,711154301"
+"cat__Longitude_-87,712670479"
+"cat__Longitude_-87,720764494"
+"cat__Longitude_-87,723903515"
+"cat__Longitude_-87,74147999"
+"cat__Longitude_-87,741528537"
+"cat__Longitude_-87,742728815"
+"cat__Longitude_-87,742747165"
+"cat__Longitude_-87,744926805"
+"cat__Longitude_-87,763674222"
+"cat__Longitude_-87,767912706"
+"cat__Longitude_-87,774281815"
+"cat__Longitude_-87,890372151"
+"cat__Longitude_-87,900983721"
+"cat__Longitude_-87,904976266"
+"cat__Longitude_-87,905227221"
+cat__Longitude_infrequent_sklearn
