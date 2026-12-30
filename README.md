@@ -24,7 +24,7 @@ Bu depo, **Veri Madenciliği (FET445)** dersi kapsamında hazırlanan **"Olay An
 - **Yorum Notu:** Kod ve kategori ağırlıkları nedensellik değil göreli bilgi kazancı gösterir; kayıt/sınıflandırma sızıntısı ve zaman-mekan etkileri ablasyon çalışmalarıyla ayrıca değerlendirilmelidir.
 
 ## Depo Yapısı
-
+'''text
 ├── README.md
 ├── requirements.txt
 ├── notebooks/
@@ -43,7 +43,7 @@ Bu depo, **Veri Madenciliği (FET445)** dersi kapsamında hazırlanan **"Olay An
 │   └── ProjectReport.pdf
 └── presentation/
     └── Presentation.mp4
-    
+'''
 ## Projenin Çalıştırılması
 
 1. GitHub deposunu bilgisayarınıza indirin veya klonlayın.
