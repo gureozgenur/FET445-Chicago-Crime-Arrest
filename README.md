@@ -33,6 +33,6 @@ Bu depo, **Veri Madenciliği (FET445)** dersi kapsamında hazırlanan **"Olay An
 │   ├── eda_overview.png
 │   ├── final_test_evaluation.png
 │   └── split_indices_seed42.json
-├── scripts/        # Veri indirme, filtreleme ve yedekleme betikleri
+├── scripts/        # Yardımcı işlemlere ilişkin açıklamalar
 ├── reports/        # Proje Önerisi (ProjectOutline.pdf) ve Final Raporu (ProjectReport.pdf)
 └── presentation/   # Sunum videosu (.mp4)
